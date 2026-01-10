@@ -7,7 +7,8 @@
 
 // -------------------- WIFI --------------------
 const char* ssid = "meghana";
-const char* password = "meghanqrst";
+const char* password = "123456789";
+//-------password must contain only numbers-----
 
 // -------------------- TELEGRAM --------------------
 String botToken = "8424279749:AAGLWc3x94f9ED6SZYNvJ8M6lXhzRLXj97k";
@@ -19,7 +20,7 @@ String chatId   = "7562426510"; // replace with your actual chat ID
 
 #define LED_GREEN 14
 #define LED_RED   27
-#define BUZZER    13
+#define BUZZER    23
 #define SDA       21
 #define SCL       22
 
@@ -201,4 +202,5 @@ void loop() {
   }
 
   delay(300);
+
 }
